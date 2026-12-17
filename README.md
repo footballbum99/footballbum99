@@ -4,35 +4,48 @@
 ---
 
 ### 🚀 About Me  
-Data analyst specializing in **Python‑based automation**, **statistical modeling**, and **API‑driven analytics**. I build end‑to‑end analytical workflows using **Pandas**, **NumPy**, **scikit‑learn**, and modern visualization libraries to automate reporting, optimize pipelines, and deliver reproducible insights.
+Data Analyst with 5+ years of financial and logistics analytics experience, specializing in Python-based automation, ETL/ELT pipelines, and interactive BI dashboards. I transform complex financial, billing, and operational datasets into decision-ready outputs using Python, SQL, Power BI, and Streamlit
 
-I work extensively with **Python**, **SQL**, **Power BI**, and cloud‑based data platforms, transforming complex financial and operational datasets into **decision‑ready outputs** that drive business impact.
+Previously at Dollar General, I oversaw POS testing and financial controls, managed $200M in transportation billing operations, and revitalized legacy Excel workflows into dynamic Power BI dashboards. Today, I build end-to-end data pipelines, automated reporting tools, and self-hosted Linux/Docker infrastructure.
+• 🎓 Education: B.A. Business Administration — University of Mississippi
+• 📜 Certification: Microsoft Power BI Data Analyst Professional Certificate (Aug 2025)
+• 🎯 Focus: Data Analyst roles where automation, reconciliation, and clean data improve decision-making
 
 ---
 
 ### 🧠 Core Skills
 
-- **Python Development** — Pandas, NumPy, SciPy, scikit‑learn, Matplotlib, Seaborn, Altair, JSON handling, scheduling libraries  
-- **Machine Learning & Modeling** — Scaling (MinMaxScaler), optimization (root_scalar), randomization, statistical modeling  
-- **Data Engineering** — ETL pipelines, ingestion, transformation, API integration, workflow automation  
-- **Data Visualization** — Matplotlib, Seaborn, Streamlit, Altair, Power BI (advanced DAX, data modeling)  
-- **SQL & Databases** — Query optimization, joins, CTEs, stored procedures  
+- **Languages & Core**: Python, SQL, Bash, Git/GitHub
+- **Data Engineering:** ETL/ELT pipelines, data ingestion, cleaning/imputation, regex parsing, relational modeling, query optimization, CTEs/subqueries, time-series processing
+- **Analytics & BI**: Power BI (DAX, data modeling), Streamlit, Plotly, Altair, Matplotlib, Seaborn, KPI reporting, financial reconciliation  
+- **DAPIs & Automation**: REST APIs, Selenium WebDriver, scheduled jobs, GitHub Actions CI/CD, rate-limit handling, logging/error recovery, backtesting 
+- **Data Science & ML: Pandas**, NumPy, SciPy, scikit-learn, feature engineering (MinMaxScaler)
+- ****Infrastructure & DevOps**: Linux, Docker, Portainer, self-hosted deployments, persistent storage, health monitoring, Pi-hole DNS filtering
 
 ---
 
 ## 🚀 Featured Project: Automated Data Pipeline & Streamlit Dashboard
 
-An end‑to‑end Python application that automates payroll data collection, cleans and structures financial datasets, and delivers an interactive analytics dashboard for exploring employee compensation across branches, job classes, and fiscal years.
+1. Metro Nashville Payroll Data Pipeline & Interactive Dashboard
 
-This project brings together:
-- **Web Automation** — Programmatically retrieves payroll data from external sources  
-- **Data Engineering** — Cleans, validates, and transforms raw financial datasets into analysis‑ready tables  
-- **Workflow Automation** — Fully reproducible pipeline built with Python scheduling and modular ETL design  
-- **Interactive Visualization** — Streamlit dashboard for filtering, comparing, and exploring compensation metrics  
+Tech Stack: Python, Selenium, Pandas, Streamlit
+🔗 Live App | 💻 Source Code
+• Built an end-to-end ETL pipeline to extract public payroll data from ArcGIS Hub, normalize and validate compensation fields, map departments, and produce dashboard-ready datasets.
+• Developed an interactive multi-tab Streamlit dashboard with fiscal-year comparisons and drill-downs from department and job-class summaries to employee pay histories (including overtime and supplemental pay).
 
-🔧 **Tech Stack:** Python, Pandas, NumPy, Selenium/Requests, Streamlit, Matplotlib/Seaborn, JSON, ETL workflows  
-📊 **Focus Areas:** Automation, data engineering, dashboard development, reproducible analytics  
+2. Bank Transaction Analysis Dashboard
 
+Tech Stack: Python, Pandas, Streamlit, Plotly, GitHub Actions
+💻 Source Code
+• Built a configurable ETL pipeline and interactive dashboard that transforms raw bank statement CSVs into categorized spending and income insights.
+• Automated transaction cleaning, merchant normalization, category mapping, duplicate validation, and incremental updates to a master dataset.
+• Added interactive filters (year, month, category, vendor), secret-based login configuration, portable data paths, regression tests, and a GitHub Actions test workflow.
+
+3. Linux Home Lab & Pi-hole DNS Ad Blocking
+
+Tech Stack: Linux, Docker, Portainer, Pi-hole
+• Migrated a mini PC from Windows to Linux and deployed Pi-hole in Docker managed via Portainer for network-wide DNS filtering and ad blocking.
+• Configured persistent storage, container updates, and service health monitoring for reliable uptime.
 ---
 
 ### 🌐 Connect With Me  
