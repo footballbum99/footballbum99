@@ -28,22 +28,20 @@ Previously at Dollar General, I oversaw POS testing and financial controls, mana
 
 1. Metro Nashville Payroll Data Pipeline & Interactive Dashboard
 
-Tech Stack: Python, Selenium, Pandas, Streamlit
-🔗 Live App | 💻 Source Code
+- Tech Stack: Python, Selenium, Pandas, Streamlit
 - Built an end-to-end ETL pipeline to extract public payroll data from ArcGIS Hub, normalize and validate compensation fields, map departments, and produce dashboard-ready datasets.
 - Developed an interactive multi-tab Streamlit dashboard with fiscal-year comparisons and drill-downs from department and job-class summaries to employee pay histories (including overtime and supplemental pay).
 
 2. Bank Transaction Analysis Dashboard
 
-Tech Stack: Python, Pandas, Streamlit, Plotly, GitHub Actions
-💻 Source Code
+- Tech Stack: Python, Pandas, Streamlit, Plotly
 - Built a configurable ETL pipeline and interactive dashboard that transforms raw bank statement CSVs into categorized spending and income insights.
 - Automated transaction cleaning, merchant normalization, category mapping, duplicate validation, and incremental updates to a master dataset.
 - Added interactive filters (year, month, category, vendor), secret-based login configuration, portable data paths, regression tests, and a GitHub Actions test workflow.
 
 3. Linux Home Lab & Pi-hole DNS Ad Blocking
 
-Tech Stack: Linux, Docker, Portainer, Pi-hole
+- Tech Stack: Linux, Docker, Portainer, Pi-hole
 - Migrated a mini PC from Windows to Linux and deployed Pi-hole in Docker managed via Portainer for network-wide DNS filtering and ad blocking.
 - Configured persistent storage, container updates, and service health monitoring for reliable uptime.
 
