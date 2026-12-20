@@ -6,7 +6,7 @@
 ### 🚀 About Me  
 Data Analyst with 5+ years of financial and logistics analytics experience, specializing in Python-based automation, ETL/ELT pipelines, and interactive BI dashboards. I transform complex financial, billing, and operational datasets into decision-ready outputs using Python, SQL, Power BI, and Streamlit.
 
-Previously at Dollar General, I oversaw POS testing and financial controls, managed $200M in transportation billing operations, and revitalized legacy Excel workflows into dynamic Power BI dashboards. Today, I build end-to-end data pipelines, automated reporting tools, and self-hosted Linux/Docker infrastructure.
+Previously at DG, I oversaw POS testing and financial controls, managed $200M in transportation billing operations, and revitalized legacy Excel workflows into dynamic Power BI dashboards. Today, I build end-to-end data pipelines, automated reporting tools, and self-hosted Linux/Docker infrastructure.
 - **🎓 Education: B.A.** Business Administration — University of Mississippi
 - **📜 Certification**: Microsoft Power BI Data Analyst Professional Certificate (Aug 2025)
 - **🎯 Focus**: Data Analyst roles where automation, reconciliation, and clean data improve decision-making
